@@ -1,11 +1,16 @@
 # [Simple Easy CrackMe]
 
 **Platform:** crackmes.one
+
 **Difficulty:** 1.5
+
 **Category:** Reverse Engineering
+
 **Date solved:** 2026-11-30
+
 **Tools:** Ghidra, wine
-**Flag / Password:** `AGIGATOR`
+
+**Author:** agigatorx
 
 ---
 
@@ -28,7 +33,7 @@ Variable definition and Switch to compute the password
 
 ## Solution
 
-If the password length is equal to 8 the `switch` compares  each character of the user input with the correct password character. If they all match then the password is accepted.
+If the password length is equal to 8 the `switch` to compute  each character of the user input with the correct password character. If they all match then the password is accepted.
 
 
 | Counter | switch case | password value |
