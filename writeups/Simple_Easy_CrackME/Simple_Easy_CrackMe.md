@@ -1,10 +1,15 @@
 # [Simple Easy CrackMe]
 
 **Platform:** crackmes.one
+
 **Difficulty:** 1.5
+
 **Category:** Reverse Engineering
+
 **Date solved:** 2026-11-30
+
 **Tools:** Ghidra, wine
+
 **Flag / Password:** `AGIGATOR`
 
 ---
