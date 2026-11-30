@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+# Solver for micky23310's "HiddenFlag" (crackmes.one)
+# The binary checks: (i*3 + (input[i] ^ 0x5a)) & 0xFF == expected[i]
+# We invert that to recover each character of the flag.
+
+# The 28 expected bytes, read from the array at 0x1400ce050 in Ghidra.
+expected = [
+    0x19, 0x1a, 0x1b, 0x2a, 0x0e, 0x7b, 0x80, 0x1a,
+    0x1a, 0x85, 0x26, 0x26, 0x8f, 0x50, 0x2f, 0x48,
+    0x35, 0x50, 0xa0, 0xa3, 0x7a, 0x44, 0x4b, 0x73,
+    0xb6, 0x73, 0x7c, 0x78
+]
+
+# Invert: undo the "+ i*3", keep it in one byte, then undo the XOR.
+flag = ''.join(
+    chr(((expected[i] - i * 3) & 0xFF) ^ 0x5a)
+    for i in range(len(expected))
+)
+
+print(flag)
