@@ -10,8 +10,6 @@
 
 **Tools:** Ghidra, wine
 
-**Flag / Password:** `AGIGATOR`
-
 **Author:** agigatorx
 
 ---
