@@ -28,6 +28,8 @@ Flag discovery through static analysis
 Starting from the entry function we follow the function calls to end on this specific function:
 
 `FUN_140001802`
+
+
 ![alt text](image.png)
 
 This is where the program asks the user to enter a flag and compare it to the real flag value.
